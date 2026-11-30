@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Contact | KUEI MALEK REBECCA</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+<header>
+    <span class="logo">KUEI MALEK REBECCA</span>
+    <nav>
+        <a href="index.html" class="">Home</a>
+        <a href="shop.html" class="">Shop</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+</header>
+<main>
+<h1>Visit or write to us</h1>
+<div class="two">
+    <form onsubmit="event.preventDefault();this.querySelector('.btn').textContent='Message sent'">
+<label for="n">Name</label>
+<input id="n" required>
+<label for="e">Email</label>
+<input id="e" type="email" required>
+<label for="t">Topic</label>
+<select id="t">
+    <option>Order</option>
+    <option>Returns</option>
+    <option>Styling advice</option>
+</select>
+<label for="m">Message</label>
+<textarea id="m" rows="4" required></textarea>
+<button class="btn" type="submit">Send message</button>
+</form>
+<div>
+    <h2 style="margin-top:0">Opening hours</h2>
+    <ul>
+        <li>Mon–Fri: 10am–7pm</li>
+        <li>Saturday: 10am–6pm</li>
+        <li>Sunday: closed</li></ul>
+<h2>Find the boutique</h2>
+<iframe title="Map" src="https://www.openstreetmap.org/export/embed.html?bbox=2.29%2C48.85%2C2.31%2C48.87&layer=mapnik" loading="lazy"></iframe>
+</div>
+</div>
+</main>
+<footer>© 2026 BAIT/26D/SS/A1846 | Timeless style, made to wear</footer>
+</body>
+</html>
